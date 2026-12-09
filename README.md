@@ -9,3 +9,5 @@ reel/post checked for real-or-not, with verdicts and summaries.
 
 Hosted on GitHub Pages from this repo. The live working copy remains the
 Reel Ledger app in Muse; this page is re-synced when new entries post.
+
+Live: https://lanly-dev.github.io/reel-ledger/
