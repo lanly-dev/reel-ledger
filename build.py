@@ -20,9 +20,9 @@ HTML = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Reel Ledger</title>
-<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png?v=6">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=6">
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=6">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png?v=7">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=7">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=7">
 <style>
   :root{
     --bg:#faf7f1; --surface:#fffdf8; --text:#1c1917; --dim:#78716c;
