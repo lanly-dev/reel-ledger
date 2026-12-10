@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="8" fill="#faf7f1"/>
-  <rect x="3" y="3" width="58" height="58" rx="5" fill="none" stroke="#1c1917" stroke-width="2.5"/>
-  <rect x="7.5" y="7.5" width="49" height="49" rx="3" fill="none" stroke="#1c1917" stroke-width="1"/>
-  <g transform="rotate(-8 32 32)">
-    <rect x="10" y="24" width="44" height="16" rx="2" fill="none" stroke="#0f766e" stroke-width="3"/>
-    <text x="32" y="33.5" text-anchor="middle" font-family="Palatino, 'Palatino Linotype', Georgia, serif" font-size="11" font-weight="bold" letter-spacing="1" fill="#0f766e">REAL</text>
-  </g>
+  <polygon points="22,28 29,28 29,63 25.5,59 22,63" fill="#0f766e"/>
+  <polygon points="31,28 38,28 38,63 34.5,59 31,63" fill="#c2410c"/>
+  <polygon points="40,28 47,28 47,63 43.5,59 40,63" fill="#b45309"/>
+  <rect x="17" y="9" width="36" height="48" fill="#fffdf8" stroke="#e3ddd2"/>
+  <rect x="13" y="5" width="38" height="51" rx="3" fill="#1c1917"/>
+  <line x1="19" y1="10" x2="19" y2="51" stroke="#faf7f1" stroke-width="1.2"/>
+  <line x1="24" y1="20" x2="42" y2="20" stroke="#faf7f1" stroke-width="2"/>
+  <line x1="24" y1="26" x2="38" y2="26" stroke="#faf7f1" stroke-width="2"/>
 </svg>
