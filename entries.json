@@ -4618,5 +4618,20 @@
   "title": "'HE DID IT ALL FOR HER' — Stan Lee Mallrats speech sad-edit",
   "verdict": "REAL AUDIO, DECONTEXTUALIZED — THE 'HE DID IT ALL FOR HER' SPEECH IS STAN LEE'S MALLRATS (1995) CAMEO, WHICH THE FILM REVEALS AS A PERFORMANCE HE WAS ASKED TO GIVE; LEE INSISTED ON THAT REVEAL BECAUSE THERE WAS ONLY EVER JOAN. EDIT CUTS IT; CAPTION IS A THIRST FUNNEL",
   "verdictTone": "mixed"
+ },
+ {
+  "creator": "the.coherence.project (Coherence Project)",
+  "entryNo": 309,
+  "id": 310,
+  "link": "https://www.instagram.com/reel/Dg4Z3sGvxNr/",
+  "notes": "Instagram reel shared by Lan via Instagram-chat handoff; processed here as #309. Downloaded, transcribed, frames read. First @the.coherence.project appearance. Source: Guri, Solewicz, Daidakulov & Elovici, Ben-Gurion University, arXiv:1606.05915 (June 2016).",
+  "platform": "instagram",
+  "postedDate": "2026-12-13",
+  "status": "filed",
+  "summary": "Instagram reel (88s; posted Dec 13 2026; 3,206 likes / 54 comments) from @the.coherence.project (Coherence Project, 559 followers), shared by Lan via handoff. Downloaded, transcribed, frames read. The claim: an air-gapped computer with no internet, WiFi, or speakers leaks secrets through its fan. In 2016, Ben-Gurion University researchers asked how malware already inside (say, via infected USB) gets data out. Software controls fan speed, so 1000 RPM means 0 and 1600 RPM means 1; a phone across the room records the hum, reads the pitch off a spectrogram, and rebuilds the bits — passwords and encryption keys from up to 8 metres away, at most 900 bits an hour. Defenses: keep phones out of secure rooms, use fanless machines, watch for fans speeding up for no reason. Verification: this is Fansmitter, a real paper — Guri, Solewicz, Daidakulov & Elovici, Ben-Gurion University, arXiv:1606.05915 (June 2016); the abstract's own numbers are 'encryption keys and passwords from a distance of zero to eight meters, with bit rate of up to 900 bits/hour' — the reel's figures are lifted faithfully. Small glosses: the 900 bits/hour (15 bits/minute) was the close-range, high-RPM mode (4000–4250 RPM at 1m); at 8m it was 10 bits/minute, and the quiet 1000–1600 RPM mode the reel describes ran 3 bits/minute — so 'a password takes only minutes' holds only in the loud, close configuration. It is also a lab proof-of-concept (Dell OptiPlex to a Galaxy S4), not a technique observed in the wild, and the closing 'could your computer be humming your secrets right now?' overstates the practical risk to ordinary users. Assessment: an unusually accurate explainer for the format — real research, correct headline numbers, sensible defenses; the drama is in the framing, not the facts. No product, no funnel beyond series follows. Why it matters for Lan: no action — filed as verified. Fansmitter is one of a family of Ben-Gurion air-gap side channels (DiskFiltration via hard-drive noise, LED-it-GO via drive LEDs).",
+  "tags": "instagram reel, fansmitter, air-gap, side channel, ben-gurion",
+  "title": "'It leaked its secrets through its FAN' — Fansmitter air-gap explainer",
+  "verdict": "REAL RESEARCH, FAITHFULLY TOLD — FANSMITTER (GURI ET AL., BEN-GURION, 2016): MALWARE MODULATES FAN RPM TO LEAK PASSWORDS/KEYS ACOUSTICALLY FROM AIR-GAPPED, SPEAKERLESS PCs, 0–8M, UP TO 900 BITS/HOUR. THAT RATE WAS CLOSE-RANGE LOUD MODE; QUIET MODE RAN 3 BITS/MIN. LAB POC ONLY",
+  "verdictTone": "real"
  }
 ]
