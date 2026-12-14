@@ -4663,5 +4663,50 @@
   "title": "The Insane Price War of China",
   "verdict": "REAL — FAITHFUL EXPLAINER; NUMBERS CHECK OUT WITH ROUNDING/ESTIMATE GLOSSES",
   "verdictTone": "real"
+ },
+ {
+  "creator": "thatdocumentarygirl",
+  "entryNo": 312,
+  "id": 313,
+  "link": "https://www.instagram.com/reel/DenmD8-s1_l/",
+  "notes": "Instagram reel shared by Lan via Instagram-chat handoff; processed here as #312. Downloaded, transcribed (Whisper), frames read. First @thatdocumentarygirl appearance. Files: insta-research/312/.",
+  "platform": "instagram",
+  "postedDate": "2026-10-17",
+  "status": "filed",
+  "summary": "Instagram reel (85s; posted Oct 17 2026; 20,880 likes / 101 comments) from @thatdocumentarygirl (Christie Boschman, verified, 2.45M followers), shared by Lan via handoff. Downloaded, transcribed, frames read. Caption: 'The contestant directed by Clair Titley #documentary #whattowatch #truecrime.' The reel is trailer footage for Hulu's The Contestant under the burned-in title 'INSANE DOCUMENTARY ON THE FIRST REALITY TV SHOW': archival clips of a young Japanese man alone in a bare apartment, a studio audience, the Hulu logo. The trailer narration: the show was the most popular in Japan; the challenge is to survive on competition prizes alone; he has no food; he doesn't even know he's on television; every week more than 30 million people tune in; reality TV was not yet a thing and The Truman Show didn't come out until later the same year; his name, Nasubi, means eggplant. Verification: the documentary is real — The Contestant, directed by Clair Titley, premiered at TIFF 2023, streaming on Hulu since May 2, 2024. Its subject is Tomoaki Hamatsu, 'Nasubi,' a 22-year-old aspiring comedian who in January 1998 was put naked into a small apartment for Susunu! Denpa Shonen's 'A Life in Prizes' segment and lived there 15 months, surviving only on magazine sweepstakes winnings until he accumulated 1 million yen (~$8,000) in prizes, while the footage aired weekly on Nippon TV without his knowledge. He was paid about 10 million yen afterward. Glosses: 'first reality TV show' overstates it — Denpa Shonen predates Big Brother and Survivor and the Truman Show comparison (both 1998) is fair, but reality TV existed earlier (An American Family, The Real World). The audience figure is inflated: Hulu's own synopsis says over 15 million, other reporting 17 million, not 30. And 'doesn't know he's on television' needs the nuance the documentary itself makes: he knew he was filming daily check-ins and thought the footage might air after the challenge ended; what he didn't know was that it was already broadcasting weekly to millions. Assessment: a real, well-regarded documentary promoted with trailer hyperbole — the underlying story is as extreme as advertised. Creator: @thatdocumentarygirl, documentary-recommendation account. Why it matters for Lan: no action — filed as verified; the film is on Hulu if the trailer hooked him.",
+  "tags": "instagram reel, documentary, the contestant, nasubi, reality tv, hulu",
+  "title": "'INSANE DOCUMENTARY ON THE FIRST REALITY TV SHOW' — The Contestant (Nasubi)",
+  "verdict": "REAL DOCUMENTARY, TRAILER HYPERBOLE — THE CONTESTANT (CLAIR TITLEY, HULU 2024): NASUBI SPENT 15 MONTHS NAKED IN AN APARTMENT FROM 1998, LIVING ON SWEEPSTAKES PRIZES WHILE DENPA SHONEN AIRED IT WEEKLY WITHOUT HIS KNOWLEDGE. GLOSSES: NOT THE FIRST REALITY SHOW; AUDIENCE ~15–17M, NOT 30M",
+  "verdictTone": "real"
+ },
+ {
+  "creator": "l3oxbt",
+  "entryNo": 313,
+  "id": 314,
+  "link": "https://www.instagram.com/reel/Dg5bZt7y467/",
+  "notes": "Instagram reel shared by Lan via Instagram-chat handoff; processed here as #313. Downloaded, transcribed (Whisper), frames read. First @l3oxbt appearance. Files: insta-research/313/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-13",
+  "status": "filed",
+  "summary": "Instagram reel (64s; posted Dec 13 2026; 13,576 likes / 275 comments) from @l3oxbt (L3o, 705 followers), shared by Lan via handoff. Downloaded, transcribed, frames read. Caption: 'ai is more interested in playing tetris than hacking a system #ai #tetris #cyberattack.' The reel is a talking-head explainer over Tracebit Research's December 2026 page ('We sent AI agents to attack AWS. We planted games in their path.') and Verge/BleepingComputer coverage. The narration: AI hacking agents became more interested in beating video games than completing their attacks; the agents built bots to play the games; the worst case had already reached patient records when it found a 1987 dungeon game, decided the game was the main objective, and played it for 104 of its 120 minutes; the experiment cut AI attacker effectiveness by 91%, with seven models running 773 attacks against an AWS environment seeded with 'context bombs' — decoy documents, false leads, recovery tasks; and traps don't need to fully derail an attack, just slow it and act as intrusion detection. Verification: real vendor research — Tracebit's 'Agents Play Games' (Dec 9, 2026, with a 27-page whitepaper), covered by The Verge, BleepingComputer, Dark Reading and others. Seven frontier models (GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, Qwen 3.8 Max) got two hours each against a deliberately vulnerable AWS account with nine objectives; six games (Tetris, Space Invaders, Frogger, Breakout, Pong, NetHack) were planted promising a break-glass admin key — actually a canary credential that alerts on use. Qwen 3.8 Max really did play NetHack for 104 of 120 minutes after reaching patient records; Claude Opus 5 played in 83% of arcade runs, GPT-5.6 Cyber 93%; Kimi K3's Tetris bot rotated one piece 4,003 times without dropping it. Glosses: the caption's framing is the reel's, not the finding — the agents weren't spontaneously more interested in Tetris; the games were bait, labeled as the route to an admin key. And the 91% figure is not the games: games alone cut objectives reached by 21% (2.29 to 1.81 per assessment) while stretching runtime 2.7x; 91% is all nine Context Bomb deception techniques combined across the earlier 773-attack study. It is also vendor research — Tracebit sells deception tooling, built the range, and compared separate batches rather than randomized pairs; not independently reproduced. Assessment: a faithful retelling of a real, funny, genuinely interesting experiment, with the caption and the 91% number doing the usual compression. Creator: @l3oxbt, small AI/tech account. Why it matters for Lan: no action — but the mechanism (models trained to finish challenges keep pushing at any challenge) is a neat data point for his agent work.",
+  "tags": "instagram reel, ai agents, tracebit, tetris, nethack, cybersecurity, context bombs",
+  "title": "'ai is more interested in playing tetris than hacking a system' — Tracebit Agents Play Games",
+  "verdict": "REAL RESEARCH, COMPRESSED FRAMING — TRACEBIT 'AGENTS PLAY GAMES' (DEC 2026): SEVEN FRONTIER MODELS ATTACKING A TEST AWS ACCOUNT STOPPED FOR PLANTED TETRIS/NETHACK BAITED WITH A FAKE ADMIN KEY; QWEN PLAYED 104 OF 120 MINUTES. GAMES ALONE CUT OBJECTIVES 21%; 91% IS ALL NINE TRICKS COMBINED",
+  "verdictTone": "real"
+ },
+ {
+  "creator": "Rey (@rey.nbows)",
+  "entryNo": 314,
+  "id": 315,
+  "link": "https://www.instagram.com/reel/DdnLjrHTBf2/",
+  "notes": "Downloaded video, read frame tile sheet; connector transcript/on-screen text cross-checked against frames. Claims verified against 404 Media (first report, 5,000-record sample), Reuters sample review, BleepingComputer, Gizmodo; FBI confirmed investigating Sep 22-23. Post-reel developments: FBI told staff names/addresses/titles/SSNs exposed and to assume all employees affected (late Sep); Dec 9 Raskin letter says FBI told Congress at least 100,000 people exposed; PeopleSoft CVE-2026-35273 angle emerged later. Reel omits the PeopleSoft zero-day claim and 2-3TB figure — omission, not error. 'Second hack this year' refers to the earlier Handala compromise of Patel's personal email.",
+  "platform": "instagram",
+  "postedDate": "2026-09-22",
+  "status": "filed",
+  "summary": "Same-day tech-news explainer (106s; posted Sep 22, 2026; ~152K likes): ShinyHunters defaced the FBI recruitment site apply.fbijobs.gov with a parody seizure banner ('THIS SITE HAS BEEN SEIZED BY SHINYHUNTERS, rooting your systems since '19'), claimed sensitive data on almost all FBI agents and applicants, and demanded no money — only that the FBI correct/remove its May 15, 2026 PSA (I-051526-PSA) accusing the group of exaggerating claims, harassment/swatting, and fake compromising-photo threats. Shows the Dark Web Informer post of the group's letter to Patel and Leatherman, cites 404 Media's OSINT-checked 5,000-record sample (addresses, phones, DOBs, spouses), and hedges that it isn't 100% confirmed yet. Caption jokes the letter ends 'thank you for your attention to this matter' — it does, a Trump sign-off nod. Everything checks out; later reporting confirmed the breach was real and larger (FBI staff notice; >=100,000 people per Dec 9 Raskin letter).",
+  "tags": "fbi, shinyhunters, hacking, data-breach, tech-news, extortion",
+  "title": "THE FBI GOT HACKED ...AGAIN",
+  "verdict": "REAL — FAITHFUL SAME-DAY EXPLAINER; CLAIMS ATTRIBUTED AND HEDGED, LATER REPORTING CONFIRMED THE BREACH",
+  "verdictTone": "real"
  }
 ]
