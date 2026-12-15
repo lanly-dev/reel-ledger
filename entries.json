@@ -4708,5 +4708,50 @@
   "title": "THE FBI GOT HACKED ...AGAIN",
   "verdict": "REAL — FAITHFUL SAME-DAY EXPLAINER; CLAIMS ATTRIBUTED AND HEDGED, LATER REPORTING CONFIRMED THE BREACH",
   "verdictTone": "real"
+ },
+ {
+  "creator": "posthumanpapers",
+  "entryNo": 315,
+  "id": 316,
+  "link": "https://www.instagram.com/reel/Dg6GACVsOFX/",
+  "notes": "Instagram reel shared by Lan via Instagram-chat handoff; processed here as #315. Downloaded, transcribed, frames read. First @posthumanpapers appearance. Files: insta-research/315/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-13",
+  "status": "filed",
+  "summary": "Instagram reel (97s; posted Dec 13 2026; 11 comments) from @posthumanpapers (4,809 followers), shared by Lan via handoff. Downloaded, transcribed, frames read. Stylized red-and-black chapter cards with narration matching the caption: a four-week beginner plan to turn an old computer into an AI machine — install Linux Mint Xfce, run Ollama with Phi-4 Mini on 8GB or the faster Qwen3 1.7B, cluster devices with the open-source tool exo, then leave an old laptop as an always-on AI server/agent. The reel itself states the bottleneck is memory and network, so use cables not Wi-Fi and only run models that fit. Verification: the tools are real — Phi-4 Mini is 3.8B, a 2.5GB Ollama download, ~8GB RAM suggested, CPU-only slowly; Qwen3 1.7B likewise; exo (exo-explore/exo, Apache-2.0, ~48K stars) genuinely clusters devices and splits models across them. Glosses: exo is Mac-first — the app needs Apple silicon, on Linux it runs CPU-only from source, and phones are not practical nodes in the current version, so 'laptops, desktops and even phones as if a single graphics card' oversells a network-bound pipeline. A 1.7-3.8B model on an old laptop will chat and summarise short text, but a reliable autonomous overnight agent sorting files and triaging an inbox is beyond that class. Assessment: sound beginner advice with the right caveat, in 'life changing / save this / hit follow' funnel packaging. Why it matters for Lan: directly relevant to his spare i3 2nd-gen/8GB box — Mint Xfce is already his pick — with the catch the reel never mentions: Sandy Bridge has no AVX2, and current Ollama/llama.cpp x86 builds generally assume AVX2, so week 2 may need a source build or an older binary.",
+  "tags": "instagram reel, old computer, linux mint, ollama, phi-4 mini, qwen3, exo, local ai",
+  "title": "\"Your old computer can run AI\" — Mint Xfce + Ollama + exo four-week plan",
+  "verdict": "REAL TOOLS, OVERSOLD ENDGAME — MINT XFCE + OLLAMA + PHI-4 MINI/QWEN3 1.7B ON 8GB AND EXO CLUSTERING ARE ALL REAL, BUT EXO IS MAC-FIRST (LINUX CPU-ONLY, PHONES NOT PRACTICAL NODES) AND A 1.7-3.8B MODEL WON'T RUN A RELIABLE OVERNIGHT INBOX AGENT",
+  "verdictTone": "gloss"
+ },
+ {
+  "creator": "Mango Shelter",
+  "entryNo": 316,
+  "id": 317,
+  "link": "https://youtube.com/shorts/kKIhNTFzILc",
+  "notes": "YouTube Short shared by Lan in insta-research; processed here as #316. Downloaded, transcribed, frames read. First Mango Shelter appearance. Files: insta-research/316/.",
+  "platform": "youtube",
+  "postedDate": "2026-12-05",
+  "status": "filed",
+  "summary": "YouTube Short (145s; posted Dec 5 2026; 1,089,534 views) from Mango Shelter (1,910 subscribers), 'A Love She Couldn't See'. Downloaded, transcribed, frames read. An AI-narrated first-person recap over clips of a Japanese drama: a visually impaired girl who navigates by white cane and tactile paving kicks a boy who grabs her cane, then checks if he's hurt — and he falls for her. 'His name was Jack.' He waits at her corner daily, confesses, brings a love letter she can't read, carries her when her cane breaks, fights moving bikes off the tactile paving so she can reach a flower park, is questioned by police and vindicated, reads her the snack menu at a horror movie, and blindfolds himself to experience her world. Identification: Koi Desu! Yankee-kun to Hakujo Girl (Love's in Sight!), the 2021 Nippon TV drama (Oct 6-Dec 15, 2021) adapted from Uoyama's manga — Hana Sugisaki as Yukiko Akaza, who has amblyopia, and Yosuke Sugino as Morio Kurokawa, the scar-faced delinquent with a kind heart. Glosses: standard recap-farm treatment — invented title, Morio renamed 'Jack', Yukiko narrating in first person, source never named, a 10-episode series compressed into one continuous romance. The underlying portrayal is faithful in outline; the manga and drama are well regarded for their accurate, non-pitying depiction of low vision and tactile paving. Assessment: real drama, anonymized and renamed for the recap funnel; nothing fabricated beyond names and compression. Why it matters for Lan: no action — filed with the source identified; the drama is Love's in Sight! if he wants the real thing.",
+  "tags": "youtube short, japanese drama, love's in sight, koi desu, recap, low vision",
+  "title": "\"A Love She Couldn't See\" — Love's in Sight! (Koi Desu! Yankee-kun to Hakujo Girl) recap",
+  "verdict": "REAL DRAMA, RECAP-FARM TREATMENT — \"A LOVE SHE COULDN'T SEE\" IS KOI DESU! YANKEE-KUN TO HAKUJO GIRL (LOVE'S IN SIGHT!, NTV 2021): HANA SUGISAKI'S LOW-VISION YUKIKO AND THE SCAR-FACED DELINQUENT MORIO, RENAMED \"JACK\", SOURCE NEVER NAMED",
+  "verdictTone": "gloss"
+ },
+ {
+  "creator": "evolving.ai",
+  "entryNo": 317,
+  "id": 318,
+  "link": "https://www.instagram.com/p/Dg741zOgL1e/",
+  "notes": "Instagram carousel shared by Lan via Instagram-chat handoff; processed here as #317. Carousel media couldn't be downloaded (audience-restricted), so this rests on the caption plus source verification. First @evolving.ai appearance. Files: insta-research/317/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-14",
+  "status": "filed",
+  "summary": "Instagram carousel (posted Dec 14 2026; 12,639 likes / 325 comments) from @evolving.ai (Evolving AI, verified, 4.96M followers), shared by Lan via handoff. Carousel media couldn't be downloaded (audience-restricted), so this rests on the caption plus source verification. The claim: 'Kling 4.5 Preview just launched on Higgsfield at $0.19 per second, generating up to 45 seconds of animation in a single generation with consistent characters, realistic physics and remarkably authentic hand-drawn animation techniques. Combine it with GPT-6.3 Astra and the Higgsfield plugin: develop characters, create manga pages and turn them into fully animated scenes directly inside ChatGPT.' It ends with #HiggsfieldPartner — a paid partnership, disclosed. Verification: the launch is real and same-day — Kling AI (Kuaishou) released Kling 4.5 Preview on Dec 14, 2026: 3-45 seconds per generation (up from 30s on 4.0), multi-shot, native audio, 480p draft mode, on Higgsfield and fal. Higgsfield's own guide says it stands out in animation while admitting realism/CG are weaker, textures can look flat, anime shots can drift 3D, and long single takes can morph; it also trades away 4.0's References mode and keyframes, taking only start/end frames. The GPT-6.3 Astra + Higgsfield plugin workflow inside ChatGPT is real too. Glosses: $0.19/second doesn't match Higgsfield's own math — on its Plus plan ($59/1,200 credits), 1080p works out to about $0.104/s ($5.53 per 45s clip) and 480p draft about $0.049/s; $0.19-0.197/s is fal's rate, and Kling direct is cheaper still ($0.072/s at 1080p). 'Anyone with a laptop' skips that the ChatGPT route needs paid plans on both sides, and 'consistent characters' is exactly what a preview model without reference inputs struggles with across a series. Assessment: a disclosed paid partner post for a real launch — specs broadly right, price wrong in the advertiser's disfavor, anime-studio framing doing the selling. Why it matters for Lan: relevant to his animation work — 45s native-audio anime generations at ~$5.53/clip on Higgsfield (cheaper direct from Kling) is a real capability jump; no purchase implied.",
+  "tags": "instagram carousel, kling 4.5, higgsfield, anime generation, ai video, paid partner",
+  "title": "\"Anyone with a laptop can now start building their own anime studio\" — Kling 4.5 Preview on Higgsfield",
+  "verdict": "PAID PARTNER POST, REAL LAUNCH — KLING 4.5 PREVIEW DOES 45S MULTI-SHOT ANIME WITH NATIVE AUDIO ON HIGGSFIELD, AND THE GPT-6.3 ASTRA PLUGIN WORKFLOW IS REAL. BUT $0.19/S IS FAL'S RATE, NOT HIGGSFIELD'S (~$0.104/S AT 1080P), AND \"ANYONE WITH A LAPTOP\" NEEDS PAID PLANS ON BOTH SIDES",
+  "verdictTone": "gloss"
  }
 ]
