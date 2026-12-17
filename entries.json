@@ -4903,5 +4903,20 @@
   "title": "'Greek people, Greece is another world' — Athens crowd work",
   "verdict": "REAL STAND-UP CLIP, OPEN FUNNEL — SERGI POLO'S ATHENS CROWD WORK: AN AUDIENCE MEMBER LEAVES MID-SHOW TO COLLECT FOOD HIS MOTHER SENT BY BUS, A REAL GREEK CUSTOM. CAPTION IS A 23-CITY EUROPEAN TOUR LIST WITH TICKET LINK; NO US DATES",
   "verdictTone": "real"
+ },
+ {
+  "creator": "@cristiancruz (Cristian Cruz)",
+  "entryNo": 328,
+  "id": 329,
+  "link": "https://www.instagram.com/reel/DhBD7QExSAh/",
+  "notes": "Instagram reel shared by Lan in the Instagram side chat; processed here as #328. Downloaded, frames read; repo verified on GitHub. First @cristiancruz appearance. Files: insta-research/328/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-16",
+  "status": "filed",
+  "summary": "Instagram reel (63s; Dec 16 2026; 7,495 plays) from @cristiancruz (2,533 followers, AI for Business). Lauren Tan's (@poteto) Nov 28 'your prompts should feel a little delusional' post (4.5M views) inspired Dan McAteer's free MIT /be-delusional skill (DannyMac180/skills, ~1.1K stars, verified: escalates target 10x-100x with hard invariant and proof bar, rewrites prompt, stops for approval). His own Nov 29 test on a slow search: baseline 10.97s; 'make it faster' 25x in 64 lines; '100x, prove it' 78x in 318 lines; both missed an apostrophe-tokenization bug (191,457 file checks) that a 2-line fix solved for 13x alone. Self-reported numbers, anti-hype moral, no comment gate.",
+  "tags": "instagram, ai coding, claude, skills, prompting, benchmark",
+  "title": "'Your prompts should feel a little delusional' — /be-delusional skill tested",
+  "verdict": "REAL SKILL, HONEST TEST — /BE-DELUSIONAL (DANNYMAC180/SKILLS, MIT, ~1.1K STARS) ESCALATES PROMPTS 10X–100X PER LAUREN TAN'S VIRAL POST. HIS OWN BENCH: '100X, PROVE IT' GOT 78X BUT COST 318 LINES AND MISSED THE APOSTROPHE BUG A 2-LINE FIX SOLVED FOR 13X. NUMBERS SELF-REPORTED; NO COMMENT GATE",
+  "verdictTone": "real"
  }
 ]
