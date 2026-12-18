@@ -5113,5 +5113,20 @@
   "title": "\"Bruh watching how to drive airplane\" — SNL skydiving sketch",
   "verdict": "REAL SKETCH, UNCREDITED REPOST — THE 'PILOT WATCHING HOW TO FLY AIRPLANE' CLIP IS PLEASE DON'T DESTROY'S SNL SKYDIVING SKETCH WITH MICHAEL KEATON AS DIRK, THE INSTRUCTOR WHO JUST LOST CUSTODY. CAPTION NAMES NO SOURCE; JAPANESE TEXT IS FILLER",
   "verdictTone": "real"
+ },
+ {
+  "creator": "@nous_research (Nous Research)",
+  "entryNo": 342,
+  "id": 343,
+  "link": "https://www.instagram.com/p/DhDnFkuM6GQ/",
+  "notes": "Instagram ad post shared by Lan in the Instagram side chat; processed here as #342. Ad metadata + store listings/docs verified. First @nous_research appearance. Files: insta-research/342/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-17",
+  "status": "filed",
+  "summary": "Instagram paid ad (Dec 17 2026) from @nous_research (verified, 18,656 followers) for Hermes Mobile, pointing to hermesagent.com/mobile. Genuine, not impersonation: launched Dec 16-17, App Store 'Hermes Agent by Nous Research' (seller Nous Research Inc, iOS 26+), Google Play equivalent. App is a remote-control client — agent runs in Hermes Cloud or your own machine via hermes gateway; self-host pairing free, Cloud plans $20-$200/mo web (more in-app).",
+  "tags": "instagram, ad, nous-research, hermes-agent, hermes-mobile, ai-agent",
+  "title": "\"The Hermes agent, in your pocket\" — Hermes Mobile ad",
+  "verdict": "REAL, OFFICIAL — NOUS RESEARCH'S OWN AD FOR HERMES MOBILE (LAUNCHED DEC 16-17, APP STORE/GOOGLE PLAY, SELLER NOUS RESEARCH INC). NOT IMPERSONATION. CAVEAT: IT'S A REMOTE CONTROL, AGENT RUNS IN HERMES CLOUD OR YOUR MACHINE; SELF-HOST PAIRING FREE, CLOUD PLANS $20-$200/MO (MORE IN-APP)",
+  "verdictTone": "real"
  }
 ]
