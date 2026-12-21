@@ -5323,5 +5323,20 @@
   "title": "500 Mbps Internet $25/mo — 1-year price lock",
   "verdict": "REAL FIRST-PARTY AD, NOT FOR SEATTLE — OPTIMUM 500 MBPS $25/MO EXISTS, BUT REQUIRES $10 CHECKING-ACCOUNT AUTOPAY DISCOUNT, TAXES/FEES EXTRA, RISES AFTER 1-YEAR LOCK, AND OPTIMUM DOESN'T SERVE WASHINGTON.",
   "verdictTone": "mixed"
+ },
+ {
+  "creator": "Tanish Choudhary (@thebotfather.ai)",
+  "entryNo": 356,
+  "id": 357,
+  "link": "https://www.instagram.com/reel/DhLyGbPMac2/",
+  "notes": "Shared via Instagram chat as #356. Downloaded, frames read, transcribed; repo verified. Cross-ref Forma #276/#283. Files: insta-research/356/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-20",
+  "status": "filed",
+  "summary": "Instagram reel (67.7s, posted Dec 20 2026, 128,642 plays, 4,022 likes, 431 comments) from @thebotfather.ai (Tanish Choudhary, verified, 8,026 followers), downloaded, frames read, transcribed. Day 52 of daily repo series: 'Someone just rebuilt Blender in Rust, shrank 953MB to under 2MB' — Sculta, 33,800+ GitHub stars in under 3 weeks; pitch vs headless Blender bpy: tiny pipe language (4 lines for a steel bracket, up to 15x fewer tokens), zero-GPU 4-view preview renders so agent self-corrects (pass rate 79 to 95% in their tests), watertight STEP/STL export, plugs into Claude Code/Codex/Antigravity via MCP, free/open source. Caption adds Etsy/Cults3D print-file money angle, comment-SCULTA gate. Verified: wrong-nebula/sculta created Dec 2 2026, ~34.9k stars/2.7k forks Dec 21, v0.4.7, pure-Rust declarative Sculta-Pipe with semantic selectors, strict manifold CSG, ~3ms 4-view PNG, 20-format import/export incl STEP AP214/STL/GLB, MCP eval/inspect/tx/export. Caveats: this is Forma from #276/#283 renamed Dec 7; not a Blender replacement (no animation/rigging/rendering, .blend via Blender bridge); binary sizes inconsistent (1.2MB claim vs 1.7-1.8MB README vs 4.1MB native measured by one reviewer); benchmarks self-reported, no independent reproduction; GPL-3.0-or-later not MIT; PRs disabled. Caption's sell-ten-parts-a-day income framing unverified. First thebotfather.ai appearance; third appearance of the project.",
+  "tags": "instagram, reel, sculta, forma, rust, cad, mcp, comment-gate",
+  "title": "Someone rebuilt Blender in Rust — 953MB to under 2MB (Sculta)",
+  "verdict": "REAL PROJECT, RENAMED FORMA (#276/#283) — SCULTA (WRONG-NEBULA/SCULTA) IS A ~1.7MB RUST HEADLESS MODELER FOR AGENTS, ~34.9K STARS. 'REBUILT BLENDER' AND 79→95% PASS RATE ARE GLOSSES; BENCHMARKS SELF-REPORTED, GPL-3.0.",
+  "verdictTone": "mixed"
  }
 ]
