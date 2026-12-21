@@ -5338,5 +5338,20 @@
   "title": "Someone rebuilt Blender in Rust — 953MB to under 2MB (Sculta)",
   "verdict": "REAL PROJECT, RENAMED FORMA (#276/#283) — SCULTA (WRONG-NEBULA/SCULTA) IS A ~1.7MB RUST HEADLESS MODELER FOR AGENTS, ~34.9K STARS. 'REBUILT BLENDER' AND 79→95% PASS RATE ARE GLOSSES; BENCHMARKS SELF-REPORTED, GPL-3.0.",
   "verdictTone": "mixed"
+ },
+ {
+  "creator": "Tuan Anh Tran (@tuasananh)",
+  "entryNo": 357,
+  "id": 358,
+  "link": "https://www.instagram.com/reel/DhOCjDSgwmz/",
+  "notes": "Shared via Instagram chat as #357, queued behind #356. Downloaded, frames read; verified vs HRT posting. Files: insta-research/357/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-21",
+  "status": "filed",
+  "summary": "Instagram reel (43.2s, posted Dec 21 2026, 6,127 plays, 173 likes, 11 comments) from @tuasananh (Tuan Anh Tran, not verified, 1,838 followers; bio 'lol watch me leetcode until i get a girlfriend'), downloaded and frame-checked. Talking-head in red jacket with bilingual EN/VI subtitles, intercut with his own proof: Hanoi-Singapore boarding pass (SQ191, May 12 2026), hotel room, HRT green-wall office photo, keyboard swag. Pitch: Explore HRT 2027 just opened, Singapore Mar 17-19 for VN/SEA/APAC students, Mumbai Apr 4-6 for India-based students aiming at Singapore, 1st-2nd year CS/Math/Stats/Physics with C++ or Python, flights+hotel covered, fast-track internship consideration; caption links hudsonrivertrading.com/hrt-job/explore-hrt and teases Discover DRW/Jane Street FTTP next. Verified against HRT posting (published Dec 11 2026, applications open): dates, eligibility, travel/hotel, fast-track consideration all match; program also runs London Mar 30-Apr 1 and NYC Apr 12-14, which he omits for his audience. Caveats: caption's '~$25K USD/month + signing bonus & housing' internship figure is his claim, not in HRT posting; AI tools prohibited in HRT assessments. Not applicable to Lan (not a 1st-2nd year student) but relevant to younger VN/SEA contacts. First tuasananh appearance.",
+  "tags": "instagram, reel, hrt, quant, internship, students, vietnam",
+  "title": "Explore HRT 2027 just opened — Singapore Mar 17-19, Mumbai Apr 4-6",
+  "verdict": "REAL PROGRAM, ACCURATE DATES — EXPLORE HRT 2027 IS OPEN (SINGAPORE MAR 17-19, MUMBAI APR 4-6, PLUS LONDON/NYC HE OMITS), TRAVEL+HOTEL PAID, 1ST-2ND YEAR STUDENTS ONLY. $25K/MO INTERN FIGURE IS HIS ADD-ON, UNVERIFIED.",
+  "verdictTone": "real"
  }
 ]
