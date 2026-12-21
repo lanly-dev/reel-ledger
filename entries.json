@@ -5308,5 +5308,20 @@
   "title": "Forget the RTX 3090: a $240 Tesla P40 gives you 24GB for local AI",
   "verdict": "REAL CARD, HEADLINE PRICE IS THE LOW TAIL — XDA (VIA MSN): P40 TYPICALLY ~$299-305 USED, NOT $240; USED 3090 ~$1,686-1,699. CAVEATS DISCLOSED IN ARTICLE. SAME STORY AS #78, PRICES UP SINCE.",
   "verdictTone": "mixed"
+ },
+ {
+  "creator": "Optimum Deals (@optimum2996)",
+  "entryNo": 355,
+  "id": 356,
+  "link": "https://instagram.com/p/Dg73u-ZMtQF/",
+  "notes": "Shared in main chat, filed as #355. Ad creative read directly; offer verified on optimum.com. Files: insta-research/355/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-14",
+  "status": "filed",
+  "summary": "Instagram image ad (created Dec 14 2026) from @optimum2996 (Optimum Deals, not verified); instagram-cli returned no post row, so creative was recovered via hatch-zeitgeist thumbnail and read directly: blue Optimum card, '500 Mbps Internet $25/mo. 1-year price lock', fine print 'with elig. $10/mo. Auto Pay & Paperless Bill discount plus taxes & fees', Check Availability CTA. Caption repeats offer. Verified on optimum.com: 500 Mbps $25/mo 1-year lock with eligible $10 Auto Pay/paperless discount plus taxes/fees, not available in all areas; terms: discount requires checking-account autopay (no credit cards), new residential customers, after 12 months price rises up to $15/mo per year until standard rates, gateway $0 first year then rises, cable version is 500 down / 20 up. Footprint is 21 states (NY/NJ/CT core plus legacy Suddenlink South/West) — Washington not served, so unusable for Lan in Seattle, whose 1 Gig fiber already beats it. Context: Optimum Communications (ex-Altice USA) filed prepackaged Chapter 11 Dec 16 2026 to cut $25.3B debt to $7.4B; company says service/pricing continue uninterrupted. First Optimum appearance.",
+  "tags": "instagram, ad, optimum, internet, price-check, not-seattle",
+  "title": "500 Mbps Internet $25/mo — 1-year price lock",
+  "verdict": "REAL FIRST-PARTY AD, NOT FOR SEATTLE — OPTIMUM 500 MBPS $25/MO EXISTS, BUT REQUIRES $10 CHECKING-ACCOUNT AUTOPAY DISCOUNT, TAXES/FEES EXTRA, RISES AFTER 1-YEAR LOCK, AND OPTIMUM DOESN'T SERVE WASHINGTON.",
+  "verdictTone": "mixed"
  }
 ]
