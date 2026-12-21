@@ -5293,5 +5293,20 @@
   "title": "5 Volunteering Websites to Gain Experience as an AI Engineer",
   "verdict": "REAL ADVICE, REAL SITES — ALL FIVE VOLUNTEERING PLATFORMS (DATAKIND, IDEALIST, CATCHAFIRE, UN VOLUNTEERS, OMDENA) EXIST AS DESCRIBED. FUNNEL IS COMMENT-'VOLUNTEER' LINK GATE FOR HER CAREER-CONTENT FUNNEL; LINKS ARE PUBLIC ANYWAY.",
   "verdictTone": "real"
+ },
+ {
+  "creator": "XDA Developers via MSN (Shivansh)",
+  "entryNo": 354,
+  "id": 355,
+  "link": "https://www.msn.com/en-us/technology/hardware-and-devices/forget-the-rtx-3090-a-240-tesla-p40-gives-you-24gb-for-local-ai/ar-AA2jZBCy",
+  "notes": "Shared via Instagram chat as #354. Web article (MSN syndication of XDA), filed as instagram platform per Ledger schema; original read at xda-developers.com. Cross-ref #78. Files: insta-research/354/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-20",
+  "status": "filed",
+  "summary": "MSN syndication of XDA Developers article by Shivansh (published Dec 20 2026), read at original after MSN fetch blocked. Claim: $240 Tesla P40 (2016 Pascal datacenter card, 24GB) runs Qwen3.8-27B Q4_K_M (16.56GB) locally at ~12 tok/s vs ~21 theoretical from 347GB/s bandwidth; ECC leaves 22,912MiB usable, ~6GB for KV cache, Gated DeltaNet layers keep 100k-token chat in budget. Price check Dec 21 2026: article itself tables typical eBay sold P40 $299 vs RTX 3090 $1,686; independent trackers agree (gpusold median P40 $301 / 3090 $1,699; InsiderLLM $275-325 median $305, cheapest working $220). So $240 is attainable low tail, not typical — same pattern as #78 (comparee.ai 4xP40 build, $150/card lucky tail vs $200-350 then); market has firmed. Article discloses taxes #78 omitted: no video ports (needs iGPU/second GPU), CPU EPS 8-pin not PCIe, 250W passive cooling needs ~$20 blower shroud, Above 4G Decoding BIOS, Pascal frozen on 580 drivers (fixes to Jun 2028) and CUDA 12 llama.cpp builds, CUDA 13 dropped it; dp4a (CC 6.1) is why P40 beats cheaper M40. Quadro P6000 ~$377 same chip with fan/ports preferred if findable. Vs Lan's RTX 4090: same 24GB, ~1/3 bandwidth, no Tensor Cores, FP16 ~1/64 — capacity-only second box, no upgrade path for his 3D/diffusion work. First XDA appearance.",
+  "tags": "web, msn, xda, tesla-p40, gpu, local-ai, price-check",
+  "title": "Forget the RTX 3090: a $240 Tesla P40 gives you 24GB for local AI",
+  "verdict": "REAL CARD, HEADLINE PRICE IS THE LOW TAIL — XDA (VIA MSN): P40 TYPICALLY ~$299-305 USED, NOT $240; USED 3090 ~$1,686-1,699. CAVEATS DISCLOSED IN ARTICLE. SAME STORY AS #78, PRICES UP SINCE.",
+  "verdictTone": "mixed"
  }
 ]
