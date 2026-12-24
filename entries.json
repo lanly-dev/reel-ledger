@@ -5578,5 +5578,20 @@
   "title": "$1.04 billion Powerball jackpot won by single ticket in Illinois",
   "verdict": "REAL NEWS, NOW RESOLVED — AUG 12 2026 DRAWING, SINGLE $2 QUICK PICK AT HY-VEE FAST & FRESH QUINCY; WINNER CLAIMED ANONYMOUSLY ~SEP 15, TOOK $450.5M LUMP SUM. CBS FIGURES ACCURATE; REEL IS AUGUST FOOTAGE.",
   "verdictTone": "real"
+ },
+ {
+  "creator": "Eric (@codingwithroby)",
+  "entryNo": 373,
+  "id": 374,
+  "link": "https://www.instagram.com/reel/De9QeVBMY-D/",
+  "notes": "Shared Dec 24 via Instagram chat (handoff said #372, stale — CBS took #372 minutes earlier; filed as #373). Downloaded, frames read, transcribed; disclosure/patch verified. Files: insta-research/373/.",
+  "platform": "instagram",
+  "postedDate": "2026-10-26",
+  "status": "filed",
+  "summary": "Instagram reel (28.0s, posted Oct 26 2026, 513,448 plays, 9,761 likes, 251 comments) from @codingwithroby (Eric, verified, 4,388 followers), downloaded, frames read, transcribed. Green-screen over International Cyber Digest / Cyber Security News posts: researcher Erica Windisch skipped coordinated disclosure, published 11 unpatched Tailscale flaws; SSH race conditions let one hacked device get root on other servers. His script: 'worst hack so far, happening right now', VPN you SSH with had 11 unpatched flaws dropped publicly, no patch/fix, worst lets attacker who takes one device get root on all others via Tailscale SSH; advice check SSH rules, turn off port forwarding. Caption overstates: 'Hackers can access every root device connected to your network'. Verified: Cyberdione Labs 'Tailworm' audit of tailscale 1.104.2 + headscale 0.29.5, 11 findings across SSH server (Unix-socket forwarding as root, races/missing privilege drop; needs one approved device + SSH policy rule), app connectors, DERP, headscale. Tailscale shipped fixed client 1.104.4 Oct 27-28 with bulletins; mitigation TS_SSH_DISABLE_FORWARDING=1, review SSH policies; headscale unauthenticated DoS reportedly remained unpatched longer. Bounded by per-pair SSH grants, not literally every device. Relevant to Lan's brxr plan: update clients, deny SSH forwarding, narrow ACLs. First codingwithroby appearance.",
+  "tags": "instagram, reel, tailscale, security, ssh, tailworm, vulnerability",
+  "title": "Tailscale has vulnerabilities! Hackers can access every root device",
+  "verdict": "REAL DISCLOSURE, NOW PATCHED — 'TAILWORM' 11 FLAWS (OCT 2026) WERE GENUINE, WORST = TAILSCALE SSH ROOT ESCALATION FROM ONE APPROVED DEVICE; CLIENT FIXED IN 1.104.4 OCT 27-28. REEL WAS ACCURATE OCT 26, STALE AS 'HAPPENING NOW'.",
+  "verdictTone": "mixed"
  }
 ]
