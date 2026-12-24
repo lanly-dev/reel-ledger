@@ -5548,5 +5548,20 @@
   "title": "Zero-click attacks explained — just your phone number (Pegasus)",
   "verdict": "REAL THREAT, REPOSTED EXPLAINER — NSO PEGASUS ZERO-CLICK IS DOCUMENTED (FORCEDENTRY, WHATSAPP CALLS, JOURNALIST TARGETING), BUT CLIP IS SOMEONE ELSE'S PODCAST CUT, 'APPLE HASN'T PATCHED IT' IS STALE, AND IT'S GOVERNMENT-ONLY, NOT ANY HACKER WITH YOUR NUMBER.",
   "verdictTone": "mixed"
+ },
+ {
+  "creator": "Valet (@valetdotdev)",
+  "entryNo": 371,
+  "id": 372,
+  "link": "https://www.instagram.com/p/Dg0QMYXAROE/",
+  "notes": "Shared Dec 24 (ig_shopping + valet.dev/for/vibe-coders destination), filed as #371. Creative read; pricing verified. Files: insta-research/371/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-11",
+  "status": "filed",
+  "summary": "Instagram video ad (15.1s creative, posted Dec 11 2026, 27 likes, 0 comments) from @valetdotdev (Valet, not verified, 25 followers; bio 'Agents that work with your team in Slack', valet.dev); ad_info confirms paid campaign, SIGN_UP CTA, headlines 'Get it off your laptop' / 'Start building free on Valet Cloud' / 'For vibe coders who build with AI' / 'A company URL in an afternoon', destination valet.dev/for/vibe-coders. Creative frames read: dark minimal animation, localhost:3000 renewals tracker goes OFFLINE when laptop closes, teammates hit 'This site can't be reached', then renewals.acme.valet.run behind 'Sign in with your company account', tracker live for team, end card 'VALET Start building free valet.dev'. Caption: close laptop and AI-built tool goes dark; Valet puts Claude Code/ChatGPT/Cursor tools at real company URL behind company sign-in, credentials/uptime handled. Verified: Valet (Blaide, Inc., SF) is real, publishes via MCP from coding agents, self-serve $0 platform fee, sites $1/mo, apps $10/mo, agents token cost +20%, no seat fees. Catches: company SSO (Okta/Entra/Google/SAML) is Enterprise at $500/mo minimum, own-AWS/behind-firewall Dedicated is $5,000/mo annual ($60k/yr), platform young (apps Oct 2026, pricing already replaced once). Genuine ad; headline promise is the enterprise tier, free tier is org-login hosting. First valetdotdev appearance.",
+  "tags": "instagram, ad, valet, vibe-coding, internal-tools, hosting",
+  "title": "Get it off your laptop — Valet for vibe coders",
+  "verdict": "REAL FIRST-PARTY AD, PRICING GATED UPWARD — VALET HOSTS AI-BUILT INTERNAL TOOLS AT COMPANY URLS (SITES $1/MO, APPS $10/MO, NO SEATS), BUT COMPANY SSO IS $500/MO ENTERPRISE AND OWN-AWS IS $60K/YR. 'START FREE' = SELF-SERVE ONLY.",
+  "verdictTone": "mixed"
  }
 ]
