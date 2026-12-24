@@ -5623,5 +5623,20 @@
   "title": "SanDisk down ~70% from June record, profit up 7,000% — why aren't investors buying?",
   "verdict": "NUMBERS REAL, FRAMING PEAK-CYCLE — SNDK -68.9% BY DEC 7, Q1 FY27 NET INCOME $8.1B VS $112M (+7,132%), REVENUE +378%, $88.9B CONTRACT RPO. LOW P/E IS ON PEAK EARNINGS; NAND SPOT -49.6% SINCE OCT IS THE BEAR CASE REEL UNDERPLAYS.",
   "verdictTone": "mixed"
+ },
+ {
+  "creator": "Richard Eve (@artofthepossible.ai)",
+  "entryNo": 376,
+  "id": 378,
+  "link": "https://www.instagram.com/reel/DeOWWyHCofX/",
+  "notes": "Shared Dec 24 via Instagram chat, filed as #376. Downloaded, frames read, transcribed; talk/claims verified. Files: insta-research/376/.",
+  "platform": "instagram",
+  "postedDate": "2026-10-08",
+  "status": "filed",
+  "summary": "Instagram reel (113.8s, posted Oct 8 2026, 181,041 plays, 5,390 likes, 2,957 comments) from @artofthepossible.ai (Richard Eve, verified, 15,256 followers), downloaded, frames read, transcribed. Talking-head + graphics (Lauren Tan pstack 10K stars, Matt Pocock skills 196K stars, talk screenshot 'FREE ON YOUTUBE', standing-rule cards): two respected AI engineers sat down first time, hour on building AI products Q4 2026; Lauren at SpaceX ships 2,000+ PRs/month vs industry 8-10 = 200x; combined skill libraries 270,000+ stars; listening beats a CS degree. Two lessons: (1) verification — give agent a browser tool, standing rule to click through app like a user every stage, screenshot proof before done; (2) level up setup systematically — weekly calendar block, Michelin-kitchen review of bottlenecks, agent mines past conversations to propose fixes. Caption: comment 'eng' for links/setup instructions. Verified: Pocock's live conversation with Lauren Tan (poteto, pstack creator, ex-Meta React, joined Cursor which SpaceX acquired into SpaceXAI, builds Grok Bot); her talk claimed 2,500 production PRs in a month, explicitly much of it gardening/maintenance not features, review by sampling with verifier agents; verification as 'hands and eyes' and weekly setup review/Recall-style history mining are her stated methods. Stars in reel's own graphics sum ~206K, not 270K. Libraries are public on GitHub — comment funnel gates public links. First artofthepossible.ai appearance.",
+  "tags": "instagram, reel, ai-engineering, matt-pocock, lauren-tan, pstack, skills, verification",
+  "title": "Matt Pocock x Lauren Tan: verification + level up your setup weekly",
+  "verdict": "REAL TALK, FAITHFUL DISTILLATION, INFLATED FRAME — POCOCK/TAN CONVERSATION AND TWO LESSONS GENUINE; 2,500 PRS/MO IS SELF-REPORTED, MUCH OF IT GARDENING, '200X' VS 8-10 AVERAGE IS APPLES-TO-ORANGES. SKILL LIBS PUBLIC, COMMENT GATE UNNECESSARY.",
+  "verdictTone": "mixed"
  }
 ]
