@@ -5803,5 +5803,20 @@
   "title": "In Space, a Fork and a Spoon Can Become One (cold welding)",
   "verdict": "REAL, EXEMPLARY CAVEATS — COLD WELDING GENUINE: OXIDE SKIN REFORMS IN AIR, NOT VACUUM; BARE METAL BONDS ATOM-TO-ATOM UNDER PRESSURE/FRETTING. DESCRIPTION ITSELF NOTES NO FORK/SPOON OR DOOR CASE, TOUCH INSUFFICIENT, HARD STEEL WEAK. GALILEO 1991 REAL CASE.",
   "verdictTone": "real"
+ },
+ {
+  "creator": "CtrlZBro (@ctrlz_bro)",
+  "entryNo": 388,
+  "id": 390,
+  "link": "https://www.instagram.com/reel/DhYbzkRPdVW/",
+  "notes": "Shared Dec 25 via Instagram chat (ig_shopping handoff; no tagged product/ad_info found), filed as #388. Downloaded, frames read, transcribed. Files: insta-research/388/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-25",
+  "status": "filed",
+  "summary": "Instagram reel (43.1s, posted Dec 25 2026, 3 comments) from @ctrlz_bro (CtrlZBro, 1,046 followers), downloaded, frames read (IDM $24.95 vs Prism UI, 32-connection bars, browser list, scheduler, themes), transcribed. Pitch: why pay IDM, liquid-glass UI, Rust engine 32 simultaneous connections/file, torrents, video grab quality choice/audio extract, browser integration, resume, speed limits, scheduling, auto-shutdown, themes/accents, AI model downloader for Hugging Face, free no ads Win/macOS/Linux. Caption links prismdl.site + github.com/FortoGraphy/prism-download-manager; no ad_info/tagged products in metadata despite shopping handoff. Verified: repo real, created Oct 15 2026, MIT, ~6.5K stars/355 forks, Rust tokio/rustls + React/Tauri 2, HTTP/FTP/HLS/DASH/BitTorrent/magnet, crash-safe resume, releases to v1.4.0 Dec 18, GitHub Actions builds + SHA256SUMS. Catches: ~2 months old, 1 contributor, 57-66 open issues, installers not code-signed (SmartScreen/Gatekeeper warnings), speed claims self-reported/untested independently, Linux x86_64 only. Direct download links in caption, no comment gate. First ctrlz_bro appearance.",
+  "tags": "instagram, reel, prism, download-manager, open-source, rust, idm-alternative",
+  "title": "Prism Download Manager — free open-source IDM alternative",
+  "verdict": "REAL REPO, README PITCH — PRISM (FORTOGRAPHY/PRISM-DOWNLOAD-MANAGER) MIT, RUST+TAURI, 32 CONNECTIONS, TORRENTS, VIDEO/MP3, BROWSER INTEGRATION, WIN/MAC/LINUX. CATCHES: 2 MONTHS OLD, 1 CONTRIBUTOR, UNSIGNED INSTALLERS, UNTESTED CLAIMS. NO TAGGED PRODUCT.",
+  "verdictTone": "real"
  }
 ]
