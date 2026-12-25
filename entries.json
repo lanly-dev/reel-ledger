@@ -5698,5 +5698,20 @@
   "title": "Verizon AI Skills for America — free AI skills training (sponsored)",
   "verdict": "GENUINE SPONSORED POST, OFFER REAL — VERIZON $70M 'AI SKILLS FOR AMERICA', 200+ FREE COURSES FOR US ADULTS 18+, NO VERIZON ACCOUNT NEEDED; CONTENT FROM GOOGLE/IBM/MICROSOFT/ANTHROPIC/OPENAI/COURSERA. BEGINNER-LEANING, PR FOR VERIZON.",
   "verdictTone": "real"
+ },
+ {
+  "creator": "An Nguyen (@anndaynee)",
+  "entryNo": 381,
+  "id": 383,
+  "link": "https://www.instagram.com/reel/DhVQbzvqw1b/",
+  "notes": "Shared Dec 25 via Instagram chat, filed as #381. Downloaded, frames read, transcribed. Files: insta-research/381/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-24",
+  "status": "filed",
+  "summary": "Instagram reel (176.8s, posted Dec 24 2026, 30,710 plays, 527 likes, 2 comments) from @anndaynee (609 followers, Vietnam AI/product creator), downloaded, frames read, Vietnamese speech transcribed (tiny model garbled, burned-in graphics govern). Caption: 'AI code quá nhanh, ngôn ngữ cũ theo không kịp nữa rồi!' Argument: apps (Discord, Xbox on PC Rust version) rewritten in Rust for speed; history assembly -> C 1972 compiled/fast -> Python 1991 interpreted/easy/slow, Python won on shipping speed; Google 75% new code AI-written (graphic credits Sundar Pichai 22/4/2026) flips tradeoff to runtime speed, but Rust compile time bottlenecks AI iteration; Anthropic's Rattle = Rust-like speed/simplicity, compiles many times faster (graphic: 22,014 lines, Rust 3.80s vs Rattle 0.2s, 18x, runtime similar); AI-written contracts/proofs beside code, planted bug Rust accepts but Rattle rejects pointing at wrong line; early GitHub experiment, Linux-only, not production; future AI rewrites of slow apps. Verified: anthropics/rattle open-sourced Dec 17 2026 Apache-2.0, Rust-like dependently-typed, requires/ensures contracts via AnTT proof assistant, verified backend to x86-64 Linux, thesis formal verification when LLMs write most code; explicitly research preview, not maintained, no contributions, not security audited, known holes, x86-64 Linux/AVX2 only, compiler bootstrap 4-6h. Google 75% figure real as Pichai Cloud Next Apr 2026 claim (self-reported, engineer-approved, later called meaningless Oct 2026). Compile benchmark is project's own/conditional (other versions of same script cite 4.79s vs 0.2-0.99s); reel's structure/numbers track Connor Davis (@connordavis.ai) Dec 20 Rattle reels incl. comment-RATTLE funnel original — Vietnamese remake, no comment gate here, follow CTA only. First anndaynee appearance.",
+  "tags": "instagram, reel, vietnamese, anthropic, rattle, rust, programming-language, formal-verification",
+  "title": "AI code quá nhanh, ngôn ngữ cũ theo không kịp nữa rồi! (Anthropic Rattle)",
+  "verdict": "MIXED — RATTLE REAL: ANTHROPIC RUST-LIKE DEPENDENTLY-TYPED LANGUAGE, GITHUB DEC 17 2026, CONTRACT PROOFS TO X86. BUT RESEARCH PREVIEW, UNMAINTAINED/UNAUDITED/KNOWN HOLES, LINUX-ONLY; COMPILE BENCHMARK MAINTAINER'S OWN/CONDITIONAL; SCRIPT TRACKS CONNOR DAVIS REELS.",
+  "verdictTone": "mixed"
  }
 ]
