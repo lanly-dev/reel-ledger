@@ -5788,5 +5788,20 @@
   "title": "The (nonlinear) job market is thriving — WEF Future of Jobs 2027",
   "verdict": "MIXED — WEF REPORT REAL, CAPTION STATS ACCURATE (>HALF GROWING ROLES 3+ SKILL GROUPS VS 14% DECLINING, AI LITERACY TOP, 7/10 NONTECHNICAL); SPOKEN 'AI CREATING 90M MORE JOBS' WRONG: NET +89M ALL TRENDS, AI NET +0.4M. PIVOT PITCH = HER BRAND.",
   "verdictTone": "mixed"
+ },
+ {
+  "creator": "AstroShort (YouTube)",
+  "entryNo": 387,
+  "id": 389,
+  "link": "https://youtube.com/shorts/tXBZ19WB0ng",
+  "notes": "Shared Dec 25 via Instagram chat, filed as #387. Downloaded, frames read, transcribed. Files: insta-research/387/.",
+  "platform": "youtube",
+  "postedDate": "2026-12-23",
+  "status": "filed",
+  "summary": "YouTube Short (30.0s, posted Dec 23 2026, 4,825,808 views, 1,400 comments) from AstroShort (2,460 subscribers), downloaded, frames read (3D animation fork/spoon, blue oxide skin, atom lattice, hatch), transcribed. Claim: fork+spoon could become one piece in space, no heat/glue, scratch+hard push; Earth air gives metal invisible skin that regrows when scratched, space no air so skin stays off, bare metal atoms can't tell pieces apart; engineers coat spacecraft moving parts or door could close never open. Description unusually honest: nobody reported fork/spoon joined, no real spacecraft door grown shut, idea from vacuum tests on silver/copper, touch insufficient, hard steel joins weakly, skin drawn blue, atom colors illustrative. Verified: cold welding solid-state bonding clean surfaces pressure not heat; oxide/adsorbed gas reforms nanoseconds in air, vacuum prevents replacement after sliding/vibration strips it; risk is galling/fretting moving parts, coatings/dry lubricants standard; textbook case Galileo high-gain antenna Apr 1991, titanium pins galled in Inconel sockets after lubricant wore off, antenna never fully deployed. Animation simplification only. First AstroShort appearance.",
+  "tags": "youtube, shorts, cold-welding, space, physics, metals",
+  "title": "In Space, a Fork and a Spoon Can Become One (cold welding)",
+  "verdict": "REAL, EXEMPLARY CAVEATS — COLD WELDING GENUINE: OXIDE SKIN REFORMS IN AIR, NOT VACUUM; BARE METAL BONDS ATOM-TO-ATOM UNDER PRESSURE/FRETTING. DESCRIPTION ITSELF NOTES NO FORK/SPOON OR DOOR CASE, TOUCH INSUFFICIENT, HARD STEEL WEAK. GALILEO 1991 REAL CASE.",
+  "verdictTone": "real"
  }
 ]
