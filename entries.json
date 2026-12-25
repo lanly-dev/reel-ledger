@@ -5758,5 +5758,20 @@
   "title": "How Immortal Trees Created Monster Bugs",
   "verdict": "MIXED — CORE REAL (CARBONIFEROUS COAL, HIGH O2 ~35%, GIANT ARTHROPODS), MECHANISM OUTDATED: LIGNIN-FUNGI LAG REJECTED 2016 (NELSON ET AL PNAS); O2 NOT DOUBLE, ARTHROPLEURA 2.5M NOT CAR-LENGTH. LAN ASKED 'REAL?' — MOSTLY, WITH GLOSSES.",
   "verdictTone": "mixed"
+ },
+ {
+  "creator": "Evolving AI (@evolving.ai)",
+  "entryNo": 385,
+  "id": 387,
+  "link": "https://www.instagram.com/p/DhAyK9IgJ7K/",
+  "notes": "Shared Dec 25 via Instagram chat, filed as #385. Carousel slides via stored media-understanding, caption + Steam page verified. Files: insta-research/385/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-16",
+  "status": "filed",
+  "summary": "Instagram carousel (posted Dec 16 2026, 27,048 likes, 643 comments) from @evolving.ai (Evolving AI, verified, 4,995,478 followers); slides via stored media-understanding (carousel not downloaded): snowy RTS gameplay montage '#1 on Steam' + graphic 90% positive, rescue/cover behaviors, drill tactics/Frontlines, trenches/mines/tunnels/drones, final Evolving AI Insights newsletter promo. Caption: Defilade RTS largely one person, full-time musician spare time, soldiers take cover/rescue, destructible multi-floor combat, AI helped buildings/text/VFX/animations, 99% animations human mocap, soundtrack composed/performed by dev, early access Dec 15 $19, 16,000+ concurrent day one. Verified on Steam page + reporting: RBGames solo dev Rynard touring musician, 4 years, Godot/Unreal, self-published after publisher offers; #1 global/US Top Sellers by revenue launch evening ahead of PoE2/CS2 stretches, peak 16,195 concurrent (16,629 Dec 19); AI disclosure verbatim 'some text, buildings and a few fx and animations made/translated with AI tools', soldiers/vehicles human, voices real, music his, 99% mocap, nothing AI-generated during play. Glosses: top-sellers = short-window revenue not units; 90% positive slide vs 81% of 1,610 reviews next morning (~80% later, Very Positive); AI label added after Sept page launch, wording shifted. Relevant to Lan's RTS. Third evolving.ai appearance (#114, #317).",
+  "tags": "instagram, carousel, defilade, steam, rts, indie-game, ai-assisted",
+  "title": "Defilade — AI-assisted indie RTS hit #1 on Steam",
+  "verdict": "REAL, CAPTION ACCURATE — DEFILADE SOLO DEV RYNARD/RBGAMES, EARLY ACCESS DEC 15 2026 $19, #1 STEAM TOP SELLERS LAUNCH DAY, 16K+ CONCURRENT. AI LIMITED (TEXT/BUILDINGS/FX) PER STEAM DISCLOSURE; SLIDE'S 90% POSITIVE OVERSTATES (81% NEXT MORNING).",
+  "verdictTone": "real"
  }
 ]
