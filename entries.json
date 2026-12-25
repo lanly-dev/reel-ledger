@@ -5773,5 +5773,20 @@
   "title": "Defilade — AI-assisted indie RTS hit #1 on Steam",
   "verdict": "REAL, CAPTION ACCURATE — DEFILADE SOLO DEV RYNARD/RBGAMES, EARLY ACCESS DEC 15 2026 $19, #1 STEAM TOP SELLERS LAUNCH DAY, 16K+ CONCURRENT. AI LIMITED (TEXT/BUILDINGS/FX) PER STEAM DISCLOSURE; SLIDE'S 90% POSITIVE OVERSTATES (81% NEXT MORNING).",
   "verdictTone": "real"
+ },
+ {
+  "creator": "Hannah Zhang (@itshannahzhang)",
+  "entryNo": 386,
+  "id": 388,
+  "link": "https://www.instagram.com/reel/Dg0bEAxvztA/",
+  "notes": "Shared Dec 25 via Instagram chat, filed as #386. Downloaded, frames read, transcribed. Files: insta-research/386/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-11",
+  "status": "filed",
+  "summary": "Instagram reel (115.6s, posted Dec 11 2026, 356,111 plays, 11,123 likes, 67 comments) from @itshannahzhang (Hannah Zhang, verified, 301,529 followers, nonlinear-careers creator), downloaded, frames read, transcribed. Pitch: never better market for nonlinear paths, highest-paying 2027 opportunity isn't another job; WEF 350-page Future of Jobs report, chart growing vs declining skill breadth, >half growing jobs need 3+ skill groups (business+people+technology), 3x declining; web developers declining vs full-stack +30%; Lovable growth engineer and OpenAI deployment-lead hybrid roles; her startup first-marketer anecdote; Stripe one-person $1M+ businesses doubled; build own business, follow CTA. Caption adds: >half growing roles 3+ skill groups vs 14% declining, ~6/10 routes cross job families, software tester -> full-stack, AI literacy top core skill, 7/10 nontechnical. Verified: WEF Future of Jobs Report 2027 published Dec 3 2026, 1,500+ employers, net +89M jobs by 2032 (217M created/128M displaced) across five macrotrends; AI largest gross mover 19M created/18M displaced, net +0.4M — reel's 'AI creating 90 million more jobs' misattributes headline net to AI. Skill-breadth, AI-literacy, 7/10, 6/10 cross-family, web dev -22%/testers -16% all match report; employer expectations, not predictions. Relevant to Lan full-stack job search. Second hannah appearance (#305).",
+  "tags": "instagram, reel, wef, future-of-jobs, careers, nonlinear, ai-literacy",
+  "title": "The (nonlinear) job market is thriving — WEF Future of Jobs 2027",
+  "verdict": "MIXED — WEF REPORT REAL, CAPTION STATS ACCURATE (>HALF GROWING ROLES 3+ SKILL GROUPS VS 14% DECLINING, AI LITERACY TOP, 7/10 NONTECHNICAL); SPOKEN 'AI CREATING 90M MORE JOBS' WRONG: NET +89M ALL TRENDS, AI NET +0.4M. PIVOT PITCH = HER BRAND.",
+  "verdictTone": "mixed"
  }
 ]
