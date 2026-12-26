@@ -5833,5 +5833,20 @@
   "title": "She named the baby Princess Beyoncé — Raising Hope pilot clip",
   "verdict": "REAL CLIP, UNNAMED SOURCE — RAISING HOPE S1E1 PILOT (FOX, SEP 21 2010): JIMMY'S ONE-NIGHT STAND LUCY IS SERIAL KILLER, EXECUTED, BABY PRINCESS BEYONCÉ RENAMED HOPE. REEL CUTS BEFORE RENAME; BIO IS UNRELATED SHIN-CHAN BAIT.",
   "verdictTone": "real"
+ },
+ {
+  "creator": "Indie Dev Radar (@indiedevradar)",
+  "entryNo": 390,
+  "id": 392,
+  "link": "https://www.instagram.com/reel/DhYbEPdNer8/",
+  "notes": "Shared Dec 25 via Instagram chat seconds after #389, filed as #390. Downloaded, frames read, transcribed. Files: insta-research/390/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-25",
+  "status": "filed",
+  "summary": "Instagram reel (41.6s, posted Dec 25 2026, 16,423 plays, 188 likes, 7 comments) from @indiedevradar (Indie Dev Radar, 555 followers, DM-us-your-game bio), downloaded, frames read (money-stack towers, on-screen source lines), transcribed. Method: estimated Steam sales divided by original team size, gross before fees/taxes. Towers: Hollow Knight ~$23M/dev ($93M/4), Vampire Survivors ~$37M solo, Terraria ~$54M/dev ($161M/3), Valheim ~$50M/dev, Balatro ~$76M, Lethal Company $100M+ spoken (~$6M frame is another title), Schedule I ~$151M solo in one year, Stardew Valley ~$271M solo Steam. On-screen: Source Gamalytic/Alinea Dec 2026, 'Steam sales before store fees, publisher share, tax. Not personal income.' Verified Stardew anchor: Eric Barone solo 4 years, 50M copies all platforms Feb 2026, 26M+ PC Dec 2024; third-party Steam gross estimates range ~$270M-$536M, one Dec 2026 model $357.5M gross/$233.8M net — reel's $271M is conservative end. Gloss: cherry-picked outliers (survivorship), original team size ignores later hires/contractors/ports, gross ignores Valve 20-30%, publisher shares, dev years/costs. Follow-for-insights funnel. First indiedevradar appearance.",
+  "tags": "instagram, reel, indie-games, steam, revenue, solo-dev, stardew-valley",
+  "title": "Indie Life — gross Steam revenue per developer towers",
+  "verdict": "MIXED — ESTIMATES PLAUSIBLE AND LABELED (GAMALYTIC/ALINEA DEC 2026, GROSS BEFORE FEES/TAX, 'NOT PERSONAL INCOME' ON SCREEN); STARDEW $271M WITHIN ESTIMATOR RANGE. SURVIVORSHIP TOWERS: OUTLIERS ONLY, TEAM SIZES ORIGINAL, NO COSTS/YEARS.",
+  "verdictTone": "mixed"
  }
 ]
