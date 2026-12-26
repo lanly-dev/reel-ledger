@@ -5908,5 +5908,20 @@
   "title": "The more you stay home, the less you want to leave (rumination)",
   "verdict": "REAL CONCEPT, MOTIVATIONAL ANIMATION — SKELETON CGI + VOICEOVER ON RUMINATION LOOP; CAPTION'S STANFORD 2015 STUDY ACCURATE (38 PEOPLE, 90-MIN NATURE VS ROAD WALK, LESS RUMINATION/SGPFC). SMALL HEALTHY SAMPLE; 2-WEEK DOCTOR NOTE INCLUDED.",
   "verdictTone": "real"
+ },
+ {
+  "creator": "Dylan Phan (@dylanphannnnn)",
+  "entryNo": 395,
+  "id": 397,
+  "link": "https://www.instagram.com/reel/DgkcfBMM76f/",
+  "notes": "Shared Dec 25 via Instagram chat, filed as #395. Downloaded, frames/subtitles read. Files: insta-research/395/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-05",
+  "status": "filed",
+  "summary": "Instagram reel (52.2s, posted Dec 5 2026, 269,256 plays, 4,516 likes, 1,973 comments) from @dylanphannnnn (Dylan Phan, 27,918 followers, Vietnamese mindset x AI), downloaded, frames read (Vietnamese subtitles/screens govern; tiny Whisper garbled). 'How to not be unemployed?' Steps shown: upload resume to Claude (Opus 5.5 Medium on screen), prompt senior recruiter list 20 best-fit positions (marketing roles 16-20 shown, prioritize Digital Marketing/Content Strategy); add Higgsfield custom connector; prompt professional web designer use Higgsfield turn resume into portfolio website with logo/video reel publish link for recruiters (dylan-phan.higgsfield.app shown); prompt go LinkedIn+Indeed find every job matching positions posted last 7 days, apply to 400 best-matching with portfolio and adjust resume. End: comment 'Resume' receive prompt. Caption 'apply smarter and harder!' Verified: Higgsfield MCP connector real (mcp.higgsfield.ai/mcp custom connector in Claude, paid subscription, credits per generation, Website Building skill in Claude). Gloss: Claude chat has no LinkedIn/Indeed apply connector; mass-apply 400 in prompt text not demonstrated, would violate platform automation rules and Lan's clean-fits/verify-first job rules; portfolio/resume-tailoring parts plausible. First dylanphan appearance.",
+  "tags": "instagram, reel, claude, higgsfield, resume, job-apply, vietnamese, comment-gate",
+  "title": "Apply smarter and harder — Claude resume + Higgsfield portfolio + 400 jobs",
+  "verdict": "MIXED — WORKFLOW PARTS REAL (CLAUDE RESUME ANALYSIS, HIGGSFIELD MCP CONNECTOR + WEBSITE SKILL, PAID PLAN/CREDITS); 'APPLY TO 400 MATCHING JOBS' ON LINKEDIN/INDEED VIA CLAUDE PROMPT IS GLOSS, NO SUCH CONNECTOR/AUTOMATION SHOWN. COMMENT-RESUME FUNNEL.",
+  "verdictTone": "mixed"
  }
 ]
