@@ -5863,5 +5863,20 @@
   "title": "12.12 group buy — 'painless' authentic Rejuran at MZ Clinic Malaysia",
   "verdict": "MIXED SALES — REJURAN REAL PN SKIN BOOSTER, QR/AUTHORIZED-CLINIC CHECKS SENSIBLE; 'REALLY DOESN'T HURT' OVERSTATES: STANDARD REJURAN ~5/10 PAIN, HB PLUS LIDOCAINE HELPS (MAKER'S 53% CLAIM, NO HEAD-TO-HEAD TRIAL). DOWNLOAD REFUSED, STORED DESCRIPTION USED.",
   "verdictTone": "mixed"
+ },
+ {
+  "creator": "Maruko Labs (@marukolabs)",
+  "entryNo": 392,
+  "id": 394,
+  "link": "https://www.instagram.com/p/DhYiIGfs4Ok/",
+  "notes": "Shared Dec 25 via Instagram chat seconds after #391 (ig_shopping handoff; ad_info present, products empty), filed as #392. Creative downloaded, frames read. Files: insta-research/392/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-25",
+  "status": "filed",
+  "summary": "Instagram sponsored video ad (15.1s, posted Dec 25 2026, 0 likes/comments) from @marukolabs (Maruko Labs, verified, 59 followers), creative downloaded via ad_info CDN, frames read (Project Akari, any avatar, sensors in/gauges up/relays out, start 7-day trial, no card your own AI keys). Headline 'Try Akari for 7 days', CTA Learn More to marukolabs.com/akari/trial, products list empty. Pitch: AI with voice/face, pick avatar/voice/personality, switch real hardware desktop or Raspberry Pi 5, full app 7 days no card, bring own OpenAI+ElevenLabs keys pay them directly, then $79 once first 300 licenses then $99. Verified on marukolabs.com: independent LA lab founded 2026 by Marco Prouve, Akari shipped Oct 12 2026, VRM/GLB avatars, GPIO/Arduino/ESP32 hardware bridge with safety gates, macOS Apple Silicon/Win10-11/Linux/Pi5, trial key by email one per address starts at setup, never auto-converts, 30-day refund, lifetime updates, license checked daily (id+device hash). Catches: BYOK usage costs ($5-10/mo light), ElevenLabs voice needs paid plan ~$6/mo, one device per license extra slots $15, Intel Macs unsupported, tiny new vendor longevity risk. No signup made. First marukolabs appearance.",
+  "tags": "instagram, ad, akari, maruko-labs, ai-companion, avatar, raspberry-pi, byok",
+  "title": "Try Akari for 7 days — AI avatar companion ad",
+  "verdict": "GENUINE FIRST-PARTY AD — MARUKO LABS AKARI REAL: 7-DAY NO-CARD TRIAL, BYOK OPENAI+ELEVENLABS, THEN $79 ONCE FIRST 300/$99. CATCHES: API COSTS YOURS, ELEVENLABS PAID PLAN ~$6/MO, 1 DEVICE/LICENSE, NEW TINY VENDOR. NO TAGGED PRODUCTS.",
+  "verdictTone": "real"
  }
 ]
