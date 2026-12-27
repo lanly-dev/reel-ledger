@@ -6088,5 +6088,20 @@
   "title": "Comment LINK — medicube Zero Pore double cleanse + mud mask test",
   "verdict": "AFFILIATE DEMO, REAL PRODUCTS, INFLATED PRICE ANCHOR — MEDICUBE ZERO PORE OIL/FOAM/MUD MASK EXIST ~$19-21 EACH TARGET/BRAND, FULL SET $66 SALE; 'PAID OVER $100, NOW UNDER $80' IS BUNDLE MATH. PORES DON'T SHRINK PERMANENTLY, SEBACEOUS FILAMENTS REFILL.",
   "verdictTone": "mixed"
+ },
+ {
+  "creator": "Keeran Jagadesan (@keeran.ai)",
+  "entryNo": 407,
+  "id": 409,
+  "link": "https://www.instagram.com/reel/DhZW4_YATLY/",
+  "notes": "Shared Dec 27 via Instagram chat, filed as #407. Downloaded, frames read, transcribed. Files: insta-research/407/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-25",
+  "status": "filed",
+  "summary": "Instagram reel (22.1s, posted Dec 25 2026, 181,879 plays, 4,011 likes, 639 comments) from @keeran.ai verified (18,434 followers), downloaded, frames read, transcribed; caption BROWSER for GitHub, bro spent over $15k AI tokens download free, 933-page test 3.77s vs headless Chromium 14.49, #contextdevpartner disclosed. Voiceover AI build own browser open sourced, crawl almost thousand pages 4x faster 97% less memory, founder Context.dev scraping tool, Blood Browser follow comment browser. Frames Yahia Bakour post 26MB zero Chromium screenshots custom JS Playwright Puppeteer Selenium MIT, table 27.9MiB vs 964MiB. Verified repo context-dot-dev/blood-browser created Dec25 22:36 UTC MIT ~2.3K stars, README 26MB, bench 933 pages 29MB/3.8s vs 1011MB/14.5s public scripts medians local site. Caveats early, audio/video no, bot-blocked sites block, heavy web apps slow, Windows WSL/Docker, no security audit don't open untrusted pages machine with secrets. $15k unverified. First keeran appearance.",
+  "tags": "instagram, reel, blood-browser, context-dev, headless-browser, scraping, mit, partner, comment-gate",
+  "title": "BROWSER for the GitHub — $15k AI-built Blood Browser",
+  "verdict": "REAL REPO, PARTNER POST — CONTEXT.DEV BLOOD BROWSER MIT, CREATED DEC 25 2026, 26MB NO CHROMIUM, OWN BENCH 933 PAGES 3.8S/29MB VS CHROMIUM 14.5S/1011MB. $15K TOKEN COST SELF-REPORTED; EARLY, NO SECURITY AUDIT, HEAVY APPS/BOT WALLS GAP. COMMENT GATE.",
+  "verdictTone": "real"
  }
 ]
