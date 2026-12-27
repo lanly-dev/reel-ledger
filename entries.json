@@ -6043,5 +6043,20 @@
   "title": "There's a metal rod inside most tank water heaters, and its only job is to rot",
   "verdict": "REAL, WELL EXPLAINED — SACRIFICIAL MAGNESIUM ANODE/CATHODIC PROTECTION, GLASS LINING GAPS, SOFTENER SPEEDS CONSUMPTION, A.O. SMITH CHECK BY YEAR 3 THEN YEARLY. ONLY SOFT SPOT: UNNAMED 'EXPERT GOT 50 YEARS' ANECDOTE; TANKLESS HAS NO ROD.",
   "verdictTone": "real"
+ },
+ {
+  "creator": "Biswash Budhathoki (@biswash.ai)",
+  "entryNo": 404,
+  "id": 406,
+  "link": "https://www.instagram.com/reel/DhakFCMiiTk/",
+  "notes": "Shared Dec 27 via Instagram chat, filed as #404. Downloaded, frames read, transcribed. Files: insta-research/404/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-26",
+  "status": "filed",
+  "summary": "Instagram reel (27.6s, posted Dec 26 2026, 31,508 plays, 553 likes, 260 comments) from @biswash.ai (16,214 followers), downloaded, frames read, transcribed. Voiceover: jailbroke iOS27 kind nobody pulled off almost 10 years, customize/install unapproved apps, Apple locked down jailbreaking died, researchers jailbroke iPhone 18 Pro untethered no computer survived restart not seen since iOS9, comment JAILBREAK send demo. Frames root terminal uid=0, ProductVersion 27.0.1, iPhone19,2, Calif Hexacon slides Paris Oct 16 2026, reboot Apple logo. Caption adds no public tool, Apple patched most bugs iOS27.2. Verified multiple outlets: Calif Hexacon Oct16 demo reboot passcode root SSH, bypass Memory Integrity Enforcement, AI helped chain per Esser/heise, no tool/code/bug names released, iOS27.2 Oct26 fixed most flaws Apple credits Calif seven CVEs. First biswash appearance.",
+  "tags": "instagram, reel, ios27, jailbreak, calif, hexacon, iphone-18-pro, comment-gate",
+  "title": "Somebody just jailbroke iOS 27",
+  "verdict": "REAL DEMO, NO PUBLIC TOOL — CALIF SHOWED UNTETHERED IPHONE 18 PRO IOS 27.0.1 ROOT JAILBREAK SURVIVING REBOOT AT HEXACON PARIS OCT 16 2026, FIRST SINCE IOS 9 ERA; IOS 27.2 (OCT 26) FIXED MOST FLAWS, CALIF CREDITED. COMMENT-JAILBREAK FUNNEL FOR PUBLIC DEMO VIDEO.",
+  "verdictTone": "real"
  }
 ]
