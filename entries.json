@@ -6283,5 +6283,20 @@
   "title": "China just put 96 gigs of memory on a gaming graphics card — Moore Threads S180",
   "verdict": "REAL ANNOUNCEMENT, HONESTLY CAVEATED — MTT S180 96GB 768-BIT 920GB/S VS 5090 32GB 1792GB/S, VENDOR 7X PROMPT / 2-3X GENERATION VS 16GB CARD, $2K RUMOR NOT FROM MOORE THREADS, NO PRICE/DATE/POWER. ENTITY LIST + DRIVER MATURITY UNMENTIONED; FRAME TYPO 5090 '26GB'.",
   "verdictTone": "real"
+ },
+ {
+  "creator": "Priyanshu (@itsprynshu)",
+  "entryNo": 420,
+  "id": 422,
+  "link": "https://www.instagram.com/reel/Dhig6GEsRxc/",
+  "notes": "Shared Dec 29 via Instagram chat, filed as #420 (handoff said #419, counter already 419). Downloaded, frames read, transcribed. Files: insta-research/420/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-29",
+  "status": "filed",
+  "summary": "Instagram reel (50.0s, posted Dec 29 2026, 59 comments) from @itsprynshu (48 followers), downloaded, frames read, transcribed. 35B Qwen4 two broken OnePlus 25 tok/s, apps/background off 28GB RAM, Wi-Fi slow ethernet link, llama.cpp share math, heats 84 degrees backs off fan, comment phone full post. Frames OnePlus Open broken inner displays headless 2.5Gb/s llama-server RPC worker. Verified Reddit u/Ok-Breadfruit-3523 Dec23 Wccftech: two damaged OnePlus Open Snapdragon 8 Gen2 16GB LPDDR5X each ~14GB usable $340 total adapters, Qwen4-35B-A3B Q4 MoE 35B total 3B active, 115 prefill 25 generation 250K context, rear covers removed. Numbers builder-reported not independently sustained benchmark, battery swelling/security traps always-plugged. First itsprynshu appearance.",
+  "tags": "instagram, reel, local-ai, qwen4, oneplus-open, llama-cpp, phone-cluster, moe",
+  "title": "Guy ran 35B Qwen4 model on two OnePlus phones",
+  "verdict": "REAL BUILD, SELF-REPORTED NUMBERS — 2 BROKEN ONEPLUS OPEN $340, 16GB EACH ~28GB USABLE, 2.5GBE LLAMA.CPP RPC, QWEN4-35B-A3B Q4 (3B ACTIVE MOE) 115 PREFILL / 25 TOK/S, 250K CONTEXT, BACKS OFF FAN ~84C. COMMENT-'PHONE' FUNNEL; BATTERY/THERMAL 24/7 RISKS.",
+  "verdictTone": "real"
  }
 ]
