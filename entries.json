@@ -6298,5 +6298,20 @@
   "title": "Guy ran 35B Qwen4 model on two OnePlus phones",
   "verdict": "REAL BUILD, SELF-REPORTED NUMBERS — 2 BROKEN ONEPLUS OPEN $340, 16GB EACH ~28GB USABLE, 2.5GBE LLAMA.CPP RPC, QWEN4-35B-A3B Q4 (3B ACTIVE MOE) 115 PREFILL / 25 TOK/S, 250K CONTEXT, BACKS OFF FAN ~84C. COMMENT-'PHONE' FUNNEL; BATTERY/THERMAL 24/7 RISKS.",
   "verdictTone": "real"
+ },
+ {
+  "creator": "Custom Adventurist (@custom_adventurist)",
+  "entryNo": 421,
+  "id": 423,
+  "link": "https://www.instagram.com/reel/Dhgh9etNoYD/",
+  "notes": "Shared Dec 29 via Instagram chat, filed as #421. Downloaded, frames read, transcribed. Files: insta-research/421/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-28",
+  "status": "filed",
+  "summary": "Instagram reel (63.2s, posted Dec 28 2026, 373,436 plays, 23,145 likes, 84 comments) from @custom_adventurist (323,353 followers Ben SLC tech), downloaded, frames read, transcribed, no ad_info/tagged products despite shopping handoff. Guy iOS27 16yo iPod Touch 2010 A4 256MB Apple didn't give iOS7 looks decent, inspired R36H Pro Max million games Apple logo power, plugged MacBook told Claude rework OS iOS, still ArkOS rebuilt frontend look iOS, home dock apps thousands games old OS trash settings Apple-like. Verified viral Dec27-28 clip developer BeLeko, iPod touch 4th gen lock Dec27 3:08 modern home Control Center Settings iOS Version 27.0/27.0.1/27.0.2/27.2.2/27.2.3 inconsistent reposts Notes Calculator Safari Hacker News; capped iOS6, 32-bit A4 cannot run modern 64-bit iOS27, recreation/theme on old jailbreak. His console claim self-reported frontend reskin plausible EmulationStation theme. First custom_adventurist appearance.",
+  "tags": "instagram, reel, ios27, ipod-touch, theme, jailbreak, r36, arkos, claude",
+  "title": "iOS 27 on 16-year-old iPod Touch, so I turned my R36 Pro Max into an iPhone",
+  "verdict": "THEME, NOT iOS — VIRAL IPOD CLIP IS IOS-27-STYLE UI RECREATION ON JAILBROKEN IOS 6-ERA HARDWARE (VERSION STRING VARIES 27.0-27.2.3 ACROSS REPOSTS), REAL IOS 27 IMPOSSIBLE A4/256MB. HIS R36H PRO MAX: CLAUDE-REBUILT IOS-LOOK FRONTEND OVER ARKOS, HONESTLY STATED. NO AD TAGS.",
+  "verdictTone": "mixed"
  }
 ]
