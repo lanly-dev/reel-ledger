@@ -48,6 +48,7 @@
   li:first-child{border-top:none}
   .row{display:flex;gap:12px}
   .gutter{width:56px;flex-shrink:0;text-align:right;font-size:18px;font-weight:700;padding-top:2px}
+  .thumb{width:72px;height:96px;object-fit:cover;border-radius:var(--radius);border:1px solid var(--border);flex-shrink:0;background:var(--surface)}
   .col{flex:1;min-width:0}
   .creator{font-weight:600;font-size:16px}
   .meta{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin-left:6px}
@@ -185,6 +186,7 @@ function render(){
     const statusLabel = STATUS[e.status] || e.status;
     return '<li><div class="row">' +
       '<div class="gutter mono">#' + e.entryNo + '</div>' +
+      '<img class="thumb" loading="lazy" alt="" src="thumbs/' + e.entryNo + '.jpg" onerror="this.remove()">' +
       '<div class="col">' +
         '<div><span class="creator">' + esc(e.creator) + '</span>' +
         '<span class="meta mono">' + esc(e.platform) + ' · ' + esc(fmtDate(e.postedDate)) + '</span></div>' +
