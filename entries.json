@@ -6418,5 +6418,20 @@
   "title": "Manly men only have daughters — Marines/Special Forces sex ratio",
   "verdict": "PLAUSIBLE MECHANISM, UNPROVEN CLAIM — SOCCER STUDY REAL BUT 75 PLAYERS/122 KIDS, AUTHORS CAUTION. NO LARGE MILITARY STUDY SHOWS EFFECT; 73K-CHILD FIGHTER-PILOT REVIEW FOUND NONE. Y-SPERM FRAGILITY HYPOTHESIS, NOT SETTLED. DM BEGIN FUNNEL.",
   "verdictTone": "mixed"
+ },
+ {
+  "creator": "Alex | AI and Tech (@alexleveled)",
+  "entryNo": 429,
+  "id": 431,
+  "link": "https://www.instagram.com/reel/DhlUar5xQe1/",
+  "notes": "Shared Dec 31 main chat, filed as #429. Downloaded, transcribed. Files: insta-research/429/.",
+  "platform": "instagram",
+  "postedDate": "2026-12-30",
+  "status": "filed",
+  "summary": "Instagram reel (60.9s, posted Dec 30 2026, 15,835 plays, 300 likes, 13 comments) @alexleveled 1,983 followers, downloaded transcribed, caption follow comment RACK free software. 8 graphics cards metal rack less than Nvidia big card, Intel Arc Pro B70 32GB each 256 total, DeepSeek V4.1 Flash 748B free, 3-bit 395GB doesn't fit 161GB lookup host rows, builder 98 tok/s one 686 16 requests, 12 cards next, $1,400 Black Friday $11,200 cards only extra platform, today $1,840 Newegg $14,700, RTX PRO 6000 96GB $17,000. Verified khr0za/blueshift GitHub 8 B70 DeepSeek UD-IQ3_XXS 98/686 Dec23 short prompts drafter 150W, NUMA hampered DDR4. B70 ASRock $1,839.99 Newegg, RTX PRO cheapest ~$16,300 Dec24. Third alexleveled after #264 #419.",
+  "tags": "instagram, reel, local-ai, intel-arc, b70, deepseek, gpu-rack",
+  "title": "8x Intel Arc Pro B70 rack runs DeepSeek V4.1 Flash 748B",
+  "verdict": "REAL BUILD, SELF-REPORTED NUMBERS — BLUESHIFT REPO 8xB70 DEEPSEEK-V4.1-FLASH 3-BIT 98 TOK/S SINGLE 686 AGGREGATE, 161GB HOST LOOKUP. PRICES CHECK ~$1,840 B70 NEWEGG VS ~$16-17K RTX PRO 6000. CARDS-ONLY MATH, COMMENT RACK FUNNEL.",
+  "verdictTone": "mixed"
  }
 ]
